@@ -77,6 +77,9 @@ A working Instagram clone built with Flutter and Firebase.
 ### 15. [GitJournal](https://github.com/GitJournal/GitJournal)
 A mobile first Markdown notes app integrated with Git, demonstrating complex sync capabilities.
 
+### 16. [BeeCount](https://github.com/TNT-Likely/BeeCount)
+A privacy-first cross-platform expense tracker (Android/iOS/Web) with offline-first design and self-hostable cloud sync (BeeCount Cloud, iCloud, Supabase, WebDAV, S3).
+
 ## UI Components
 
 ### 1. [Flutter UI Kit](https://github.com/iampawan/Flutter-UI-Kit)

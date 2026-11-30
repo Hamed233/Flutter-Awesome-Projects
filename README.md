@@ -32,6 +32,9 @@ A curated collection of 200+ Flutter open source projects to help developers lea
 
 ## Production-Ready Open Source Apps
 
+### [Trayzero](https://github.com/roman10/trayzero)
+A GPLv3 Flutter Getting Things Done app for Android and iOS, with guided inbox processing, a Weekly Review, and on-device task storage.
+
 ### 1. [Flutter GitHub Client](https://github.com/flutterchina/gitme)
 A full-featured GitHub client app built with Flutter. Includes user authentication, repository browsing, code viewing, and issue tracking.
 
